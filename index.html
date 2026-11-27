@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARBAJ GAMING PRO</title>
+<style>
+body {
+  background:#101018;
+  color:white;
+  font-family:Arial;
+  text-align:center;
+  padding:20px;
+}
+h1 {color:#ff3030;}
+.panel {
+  background:#242431;
+  padding:20px;
+  margin:15px 0;
+  border-radius:15px;
+}
+button {
+  background:#ff3030;
+  color:white;
+  padding:13px;
+  border:0;
+  border-radius:9px;
+  margin:8px;
+}
+input {width:90%;}
+</style>
+</head>
+<body>
+<h1>🔥 ARBAJ GAMING PRO 🔥</h1>
+<p>Welcome Gamer!</p>
+
+<div class="panel">
+<h2>🎯 Aim Practice</h2>
+<button onclick="alert('Aim Practice Started!')">START</button>
+</div>
+
+<div class="panel">
+<h2>🔫 Recoil Practice</h2>
+<button onclick="alert('Practice Started!')">START</button>
+</div>
+
+<div class="panel">
+<h2>⚙️ Sensitivity Settings</h2>
+<input type="range" min="1" max="100" value="50"
+oninput="document.getElementById('val').innerText=this.value">
+<p>Sensitivity: <span id="val">50</span></p>
+</div>
+
+<p>Made with ❤️ by ARBAJ GAMING</p>
+</body>
+</html>
